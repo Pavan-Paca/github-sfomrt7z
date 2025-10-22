@@ -1,0 +1,27 @@
+{
+  "name": "stockverse-backend",
+  "version": "1.0.0",
+  "description": "StockVerse AI Platform Backend API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["stockverse", "api", "backend", "supabase", "express"],
+  "author": "StockVerse Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "@supabase/supabase-js": "^2.76.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "express-rate-limit": "^7.1.5",
+    "compression": "^1.7.4"
+  }
+}
